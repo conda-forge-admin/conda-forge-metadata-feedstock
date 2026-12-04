@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: conda-forge-metadata
-  version: "2026.9.10"
+  version: "2026.12.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/conda-forge/conda-forge-metadata/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 9bee6e0c3e5f13bca62b4ce64b1472483f1ef83f9d2cc1a3987cb754d179a71c
+  sha256: dd21ecc0ec540c2c19927cc03cbc2bd11e756db4af3d9326d62126548a440fff
 
 build:
   number: 0
